@@ -104,7 +104,7 @@ Cybersecurity professional focused on **digital forensics, ethical hacking and s
 | [Firewall Kit](https://github.com/Mayky23/Firewall_Kit) | Firewall and access-control resources to harden Linux environments |
 | [DockerGen](https://github.com/Mayky23/DockerGen) | Generates reproducible Docker environments for labs and service stacks |
 | [Telegram Bot on Ubuntu Server](https://github.com/Mayky23/Bot-Telegram-Ubuntu-Server) | Telegram bot deployment on Ubuntu Server for automation and operational visibility |
-| [Cybersecurity Audit](https://github.com/Mayky23/Informe-de-Seguridad-Exposicion-de-Datos-en-Portal-Educativo-ESP) | Security report on data exposure in an educational portal, with remediation recommendations |
+| Cybersecurity Audit (private) | Security report on data exposure in an educational portal, with remediation recommendations |
 
 **🌐 Web apps**
 
