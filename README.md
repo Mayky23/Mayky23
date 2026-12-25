@@ -111,7 +111,7 @@ Cybersecurity professional focused on **digital forensics, ethical hacking and s
 | Project | Description |
 |---|---|
 | [Ticket Manager](https://mayky23.github.io/Ticket-Management/) | Ticketing platform to centralise operational requests and streamline internal workflows |
-| [AeroWeather](https://mayky23.github.io/AeroWeather/) | Weather site with aeronautical information presented clearly and accessibly |
+| AeroWeather | Weather site with aeronautical information presented clearly and accessibly |
 | [Linux Academy](https://mayky23.github.io/Linux-Academy/) | Educational platform concept to organise Linux knowledge, exercises and guided content |
 
 ➡️ See them all on my [portfolio](https://mayky23.github.io/#portfolio).
